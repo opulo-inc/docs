@@ -2,11 +2,6 @@
 
 Now you'll scan for and configure your LumenPnP Feeders in OpenPnP.
 
-!!! warning "v2 LumenPnP Users"
-      If you have a v2 LumenPnP, the default Z height of your nozzle could cause a collision with feeders. We recommend printing and installing updated Z-gantries (shown below) and nozzle rack, which moves your nozzles up 13mm preventing a collision. You can download them [here](https://github.com/opulo-inc/lumenpnp/releases/download/v3.0.4/LumenPnP-STLs-v3.0.4.zip).
-
-      ![nozzles shifted up 13mm](img/nozzles-shifted.webp)
-
 ## Scanning for Feeders
 
 1. Click on the `Feeders` tab.

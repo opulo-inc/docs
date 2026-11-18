@@ -4,7 +4,7 @@
 
 [![Powered Feeder Setup][1]][2]
 
-[1]:  ../../../../feeders/1-overview/img/8mm-v110-no-arm-no-glow.webp
+[1]:  ../../../../feeders/1-overview/img/all-feeders-full-size.webp
 [2]:  ../../../../feeders/1-overview/feeder-overview.md "Redirect to powered feeder setup"
 
 ---
