@@ -6,7 +6,7 @@
 
 **To properly use OpenPnP with the LumenPnP V3**, you need to configure the software with your machine's specifications, such as size, camera setup, and other essential settings. To simplify this, we provide a set of pre-configured files. Follow the steps below to import them correctly.
 
-⚠️ If you are setting up a LumenPnP V4, you cannot use this page. Follow [this link](../../openpnp/v4-1/preflight/index.md) to the correct V4 config files. ⚠️
+⚠️ If you are setting up a LumenPnP V4, you cannot use this setup. Please click the OpenPnP configuration tab at the top of the whole page.
 
 ---
 
@@ -30,8 +30,9 @@ We will be doing the following steps for the OS you have chosen.
 
 1. Before continuing, **it is imperative to ensure OpenPnP is not running** and fully closed.
 
-1. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` by going to the [Software Updates Page](../../software-updates/index.md) and returning to this page after.
-    * ![V3 Config Files Download](img/v3-config-download.webp)
+2. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` 
+    * V3 <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v3.2.2/LumenPnP-Config-v3-03.zip" class="download-button">Download V3.0 Configuration Files</a>
+    * V2 (Old) <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v4.0.0/LumenPnP-Config-v2-00.zip" class="download-button">Download V2.0 Configuration Files</a>
 
 1. Unzip the V3 config files to a location you will remember, while confirming it contains a `machine.xml` and a `vision-settings.xml`.
 
@@ -52,21 +53,22 @@ We will be doing the following steps for the OS you have chosen.
 
 1. Before continuing, **it is imperative to ensure OpenPnP is not running** and fully closed.
 
-1. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` by going to the [Software Updates Page](../../software-updates/index.md) and returning to this page after.
-    * ![V3 Config Files Download](img/v3-config-download.webp)
+2. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` 
+    * V3 <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v3.2.2/LumenPnP-Config-v3-03.zip" class="download-button">Download V3.0 Configuration Files</a>
+    * V2 (Old) <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v4.0.0/LumenPnP-Config-v2-00.zip" class="download-button">Download V2.0 Configuration Files</a>
 
-1. Unzip the V3 config files to a location you will remember, while confirming it contains a `machine.xml` and a `vision-settings.xml`.
+3. Unzip the V3 config files to a location you will remember, while confirming it contains a `machine.xml` and a `vision-settings.xml`.
 
-1. Locate OpenPnP’s hidden configuration folder (.openpnp2)
+4. Locate OpenPnP’s hidden configuration folder (.openpnp2)
     * **Enable hidden files** by following [these instructions](https://support.microsoft.com/en-us/windows/show-hidden-files-0320fe58-0117-fd59-6851-9b7f9840fdb2).
     * Navigate to:
         * Windows Vista or Newer: `C:\Users\[username]\.openpnp2`
         * Windows XP or Older: `C:\Documents and Settings\[username]\.openpnp2`
     * Locate and open the `.openpnp2` folder that is now visible.
 
-1. In the `.openpnp2` folder, backup the existing files `machine.xml`, `packages.xml`, `parts.xml`, and `vision-settings.xml` by copying them to a safe location.
+5. In the `.openpnp2` folder, backup the existing files `machine.xml`, `packages.xml`, `parts.xml`, and `vision-settings.xml` by copying them to a safe location.
 
-1. **Replace** the old `machine.xml` and `vision-settings.xml` files in the `.openpnp2` folder with the new `machine.xml` and `vision-settings.xml` files you unzipped earlier.
+6. **Replace** the old `machine.xml` and `vision-settings.xml` files in the `.openpnp2` folder with the new `machine.xml` and `vision-settings.xml` files you unzipped earlier.
 
 ---
 
@@ -74,8 +76,9 @@ We will be doing the following steps for the OS you have chosen.
 
 1. Before continuing, **it is imperative to ensure OpenPnP is not running** and fully closed.
 
-1. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` by going to the [Software Updates Page](../../software-updates/index.md) and returning to this page after.
-    * ![V3 Config Files Download](img/v3-config-download.webp)
+2. Download the zipped OpenPnP V3 Config Files for the `LumenPnP V3` 
+    * V3 <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v3.2.2/LumenPnP-Config-v3-03.zip" class="download-button">Download V3.0 Configuration Files</a>
+    * V2 (Old) <a href="https://github.com/opulo-inc/lumenpnp/releases/download/v4.0.0/LumenPnP-Config-v2-00.zip" class="download-button">Download V2.0 Configuration Files</a>
 
 1. Unzip the V3 config files to a location you will remember, while confirming it contains a `machine.xml` and a `vision-settings.xml`.
 
