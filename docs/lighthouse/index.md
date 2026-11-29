@@ -2,12 +2,26 @@
 
 Lighthouse is fully open source pick and place control software, developed by Opulo. It is intended to run on a Raspberry Pi 4 or newer, and host the UI as a website over the network, similar to Octoprint.
 
-![ui photo]()
+![ui photo](img/lighthouse-ui.webp)
 
 !!! warning "BETA"
     Lighthouse is currently in BETA. This means that there are likely bugs, and many features are missing. Lighthouse is *not* currently intended for production use, but if you're willing to test, we'd love any and all feedback! Filling out an Issue on Github is the best way to report an issue.
 
-For information about the roadmap, current features, and the code itself, check out Lighthouse's Github Repo.
+We have lots of features on our roadmap. A non-comprehensive list follows:
+
+- Altium and EasyEDA import
+- UI refresh
+- Scripting Support
+- Composite vision
+- Determining board pose without fiducials
+- Setting feeder pick position with the camera
+- Pneumatic Z probing
+- Automatic updates
+- Wifi configuration after boot
+- Click to jog in camera feed
+- And many, many more
+
+## Materials
 
 Before installing, you'll need a few things:
 
@@ -21,4 +35,4 @@ Before installing, you'll need a few things:
 !!! note "What is `glimmer`?"
     Glimmer is the codename for Lighthouse that we used during development. You'll likely see glimmer written throughout the codebase and during install.
 
-Next, let's install [Lighthouse](./install/).
+Next, let's install [Lighthouse](./install/index.md).
