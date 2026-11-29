@@ -485,36 +485,20 @@ a.md-nav__link:hover {
    INDIVIDUAL CARD COLORS
    ========================================== */
 
-/* CARD 1: V4.2 */
-.md-typeset .grid.cards.lumenpnp-selection-cards > ul > li:nth-child(1) {
+/* DARK MODE: Original colors */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards.lumenpnp-selection-cards > ul > li {
     --card-bg: #1f2633;
     --card-border: #38466b;
     --card-hover-bg: #38466b;
     --card-hover-border: #DAA520;
 }
 
-/* CARD 2: V4.1 */
-.md-typeset .grid.cards.lumenpnp-selection-cards > ul > li:nth-child(2) {
-    --card-bg: #1f2633;
-    --card-border: #38466b;
-    --card-hover-bg: #38466b;
-    --card-hover-border: #DAA520;
-}
-
-/* CARD 3: V4.0 */
-.md-typeset .grid.cards.lumenpnp-selection-cards > ul > li:nth-child(3) {
-    --card-bg: #1f2633;
-    --card-border: #38466b;
-    --card-hover-bg: #38466b;
-    --card-hover-border: #DAA520;
-}
-
-/* CARD 4: V3.2 and Earlier */
-.md-typeset .grid.cards.lumenpnp-selection-cards > ul > li:nth-child(4) {
-    --card-bg: #1f2633;
-    --card-border: #38466b;
-    --card-hover-bg: #38466b;
-    --card-hover-border: #DAA520;
+/* LIGHT MODE: New colors */
+[data-md-color-scheme="default"] .md-typeset .grid.cards.lumenpnp-selection-cards > ul > li {
+    --card-bg: #e2eefe;
+    --card-border: #B8CBE3;
+    --card-hover-bg: #c8defb;
+    --card-hover-border: #B8860B;
 }
 
 /* ==========================================
@@ -528,6 +512,11 @@ a.md-nav__link:hover {
     font-size: 0.8rem;
     font-weight: 600;
     margin: 0.3rem 0 0.7rem;
+}
+
+/* Darker gold labels for light mode */
+[data-md-color-scheme="default"] .md-typeset .lumenpnp-version {
+    color: #8A6200;
 }
 
 /* Consistent image sizing */
