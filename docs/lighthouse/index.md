@@ -35,4 +35,4 @@ Before installing, you'll need a few things:
 !!! note "What is `glimmer`?"
     Glimmer is the codename for Lighthouse that we used during development. You'll likely see glimmer written throughout the codebase and during install.
 
-Next, let's install [Lighthouse](/lighthouse/install/index.md).
+Next, let's install [Lighthouse](/lighthouse/install/).
