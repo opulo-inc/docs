@@ -2,7 +2,7 @@
 
 Lighthouse is fully open source pick and place control software, developed by Opulo. It is intended to run on a Raspberry Pi 4 or newer, and host the UI as a website over the network, similar to Octoprint.
 
-![ui photo](img/lighthouse-ui.webp)
+![ui photo](/lighthouse/img/lighthouse-ui.webp)
 
 !!! warning "BETA"
     Lighthouse is currently in BETA. This means that there are likely bugs, and many features are missing. Lighthouse is *not* currently intended for production use, but if you're willing to test, we'd love any and all feedback! Filling out an Issue on Github is the best way to report an issue.
