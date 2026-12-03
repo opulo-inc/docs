@@ -114,6 +114,13 @@ Once the feeder is physically installed, it needs to be configured in OpenPnP so
      ![Manually move closer to the correct feeder location](images/strip-feeder-adust-pocket-location-with-top-cam.webp)
 <br/><br/>
 
+1. **Assign a part to Feeder**
+    * You must tell OpenPnP what part is loaded in this feeder before it can be used.
+    * Assign the part by clicking on the drop down menu and choosing **R_0603_1608Metric-R_Small**
+     ![Manually move closer to the correct feeder location](images/strip-feeder-assign-part-to-feeder.webp)
+    * click **Apply** to ensure it saved the change.
+
+
 1.  **Apply and enable the feeder**
     * Click the `Enabled` checkbox in the feeder list.<br/><br/>
      ![Enable the feeder so that it is used](images/strip-feeder-enable-feeder.webp)
@@ -143,6 +150,10 @@ Go to: Packages tab > select a package > Nozzle Tips tab > Check  the box for gi
         * Lower the Z height of the saved feeder pick location by `0.1mm`.
         * Press `Apply` to save the change.
         * Retry picking the component.
+
+    !!! warning "Nozzle not compatible with package?"
+        If you see an error message like the image below, check that the feeder's part is properly assigned or that the package has the nozzle tip assigned to it.
+         ![](images/strip-feeder-error-assign-part.webp)
 
     !!! warning "Effective Safe Z Coordinate Error"
         If you see an "Effective Safe Z Coordinate" error, ensure that the part height is correctly set in the Parts tab.
