@@ -26,6 +26,11 @@ Place the three mounting components in the positions shown below:
 
 ![Mounting hardware positions for the FTP PCB](images/ftp-board-mounting-hardware-setup-vid.webp)
 
+!!! warning "Difficult to thread?"
+    Having trouble getting the thumbscrews threaded into the plate? It can be difficult to get the thread started in the tapped holes. We also include some screws and washers to make it much easier to thread and tighten your board mounting hardware. Use these and the included allen key set if you're having trouble threading with the thumbscrew alone, or want some extra torque when securing them.
+
+    ![washer and bolt for mounting hardware](images/IMG_5275.webp)
+
 ### Apply double-sided tape
 
 The FTP PCB uses double-sided tape to hold components during the test, eliminating the need for solder paste.
