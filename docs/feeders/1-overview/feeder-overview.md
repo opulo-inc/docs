@@ -6,11 +6,11 @@ The LumenPnP Feeder is an open source SMT component tape feeder that can reliabl
 
 The feeder uses the open source [Photon feeder controller firmware](https://github.com/photonfirmware/photon), and talks the Photon protocol over RS-485 to any Marlin host with RS-485 support.
 
-There are **50 Feeder Slots** on the LumenPnP. 8mm and 12mm feeders take up one slot, and 16mm and 24mm feeders take up two slots. You can fit up to 50x 8mm or 12mm Feeders on the front and back rail of your LumenPnP when using two build plates.
+There are **50 Feeder Slots** on the LumenPnP. 8mm and 12mm feeders take up one slot, and 16mm and 24mm feeders take up two slots. You can fit up to 50x 8mm or 12mm Feeders on the front and back rail of your LumenPnP when using the stock two build plates.
 
 ![2 plates with 50 feeders](img/v4.2-2x-plate-layout.webp){style="display:block;width:50%;margin:20px auto;"}
 
-If you'd like to add a third staging plate, you can fit 25x 8mm or 12mm Feeders on the front rail of your LumenPnP.
+If you'd like to add a third build plate, you can fit 25x 8mm or 12mm Feeders on the front rail of your LumenPnP.
 
 ![3 plates with 25 feeders](img/v4.2-3x-plate-layout.webp){style="display:block;width:50%;margin:20px auto;"}
 
