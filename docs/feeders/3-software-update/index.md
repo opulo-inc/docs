@@ -17,7 +17,7 @@ Please update to the latest version of OpenPnP 2.6
 
 1. Connect the included programmer to your computer.
    <!-- TODO: Get photo of programmer plugged into computer -->
-2. Download the most recent firmware [here](../../software-updates/index.md), a specific version from the [Photon releases page](https://github.com/photonfirmware/photon/releases), or [compile it yourself](https://github.com/opulo-inc/feeder).
+2. Download the firmware that matches your feeder [here](../../software-updates/index.md). All 16mm and 24mm feeders, and v2 8mm and 12mm feeders, use V2 firmware. Original (v1) 8mm and 12mm feeders use V1 firmware. The two are built for different chips and are not interchangeable. You can also download a specific version from the [Photon releases page](https://github.com/photonfirmware/photon/releases), or [compile it yourself](https://github.com/opulo-inc/feeder).
 3. Download and install the [STM32CubeProgrammer application](https://www.st.com/en/development-tools/stm32cubeprog.html#section-get-software-table).
 4. Open the STM32CubeProgrammer application
 5. On the Blue dropdown next to the connect button, select `UART`.

@@ -2,7 +2,7 @@
 
 While the LumenPnP is capable of populating the vast majority of PCBs, there are general design guidelines that will help make population as smooth and automated as possible.
 
-All machine capabilities can also be found in the LumenPnP V4 [brochure](https://cdn.shopify.com/s/files/1/0570/4256/7355/files/brochure-v4_compressed.pdf?v=1783522165).
+All machine capabilities can also be found in the LumenPnP v4.2 [datasheet](https://cdn.shopify.com/s/files/1/0570/4256/7355/files/Brochure_v4.2.pdf?v=1795030304).
 
 Also be sure to check out the page for [Setting Up An SMT Line](https://www.opulo.io/pages/set-up) or [Hardware.cafe](https://hardware.cafe/) for information and resources for midscale manufacturing.
 
@@ -34,7 +34,16 @@ While it's impossible to list every IC and component package that the LumenPnP i
 
 ## PCB
 
-When designing the board, be sure to keep the PCB's dimensions under **210mm x 390mm**. If you are panelizing your PCB, be sure to keep the resultant dimensions of the panel smaller than this dimension as well. Note that this dimension assumes a third staging plate has been mounted to your machine.
+The largest PCB depends on how many Build Plates are mounted on your machine. For the LumenPnP v4.2:
+
+| Setup | Maximum PCB Size | Long, Narrow PCBs |
+| --- | --- | --- |
+| Two Build Plates (stock) | **315mm x 270mm** | 390mm x 185mm |
+| Three Build Plates | **315mm x 325mm** | 390mm x 240mm |
+
+A third Build Plate covers the back feeder rail, so only the 25 slots on the front rail can be used with it. If you are panelizing your PCB, the finished panel needs to fit these dimensions too. You can check how your board and feeders fit together with the [layout tool](https://config.opulo.io).
+
+On a LumenPnP v4.0 or v4.1, the bottom camera sits in the middle of the staging plate, so the limits are smaller: 240mm x 150mm or 390mm x 120mm with the stock plates, and 390mm x 210mm with a third staging plate.
 
 It's also important to make sure that your PCB has [fiducials](https://en.wikipedia.org/wiki/Fiducial_marker#Printed_circuit_boards) to allow the LumenPnP to find your PCB in space for accurate population. We recommend using a **1mm diameter fiducial with at least a 2mm diameter soldermask opening**. This gives OpenPnP an easier time identifying the fiducial with machine vision. In KiCAD, this footprint is called `Fiducial:Fiducial_1mm_Mask2mm`.
 

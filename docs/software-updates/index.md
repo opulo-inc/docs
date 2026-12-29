@@ -20,17 +20,17 @@ This page contains the most up-to-date or recommended version of all the firmwar
 
 ---
 
-## V2 Photon Feeder Firmware (For new feeder design only - 11/2026)
+## V2 Photon Feeder Firmware (All 16mm and 24mm feeders, and v2 8mm and 12mm feeders)
 
 ([Instructions](../feeders/3-software-update/index.md))
 
-<a href="https://github.com/photonfirmware/photon/releases" class="download-button">(V2.0) Latest Photon Feeder Firmware</a>
+<a href="https://github.com/photonfirmware/photon/releases/tag/v2.0.0" class="download-button">(V2.0.0) Photon Feeder Firmware</a>
 
-### V1 Photon Feeder Firmware (For original feeder design only)
+### V1 Photon Feeder Firmware (Original v1 8mm and 12mm feeders only)
 
 ([Instructions](../feeders/3-software-update/index.md))
 
-<a href="https://github.com/photonfirmware/photon/releases#release-v1.0.7" class="download-button">(V1.0.7) Photon Feeder Firmware</a>
+<a href="https://github.com/photonfirmware/photon/releases/tag/v1.0.7" class="download-button">(V1.0.7) Photon Feeder Firmware</a>
 
 ---
 

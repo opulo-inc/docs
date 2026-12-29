@@ -1,6 +1,6 @@
 # Feeder UART Bootloader Fix
 
-This guide is for fixing an issue in a small batch of feeders where they can't be reprogrammed using the programming dongle that came with your feeders. This issue **does not** affect the feeder's normal operation.
+This guide is for fixing an issue in a small batch of feeders where they can't be reprogrammed using the programming dongle that came with your feeders. This issue **does not** affect the feeder's normal operation. It only affects original (v1) 8mm and 12mm feeders.
 
 Our chip supplier sourced a slightly different version of the RS-485 transceiver we use with the exact same part number, just from a different lot. This lot behaves slightly differently when the DE/RE pins are left floating: the previous lot would default itself to a disabled state which allows UART programming, but the new lot has just enough leakage current to end up being enabled, which causes it to interfere with communication from the UART programmer.
 
@@ -24,7 +24,7 @@ We've developed a new version of firmware that has a workaround for this bug, an
 ### Instructions
 
 1. Prepare your computer to flash the new firmware (MacOS and Linux).
-      1. Download the `.elf` file from the most recent release of Photon [here](https://github.com/photonfirmware/photon/releases).
+      1. Download the `.elf` file from [Photon release v1.0.7](https://github.com/photonfirmware/photon/releases/tag/v1.0.7). Do not use v2.0.0 or newer. It is built for a different feeder motherboard with a different chip, and will not work on the feeders this guide is for.
       2. Install `arm-none-eabi-gdb` if it is not installed already.
         1. MacOS using Homebrew: `brew install arm-none-eabi-gdb`
         2. Linux using apt: `sudo apt install arm-none-eabi-gdb`
@@ -50,7 +50,7 @@ We've developed a new version of firmware that has a workaround for this bug, an
    ```
    after replacing `/path/to/firmware.elf` and `/dev/BLACK_MAGIC_PROBE_PORT` with the correct paths for your machine.
 
-Your feeder now has the ability to update firmware over UART, but now enters the bootloader by holding both feeder buttons until the blue and red flashing lights stop. Check out the [feeder programming page]() to see full instructions.
+Your feeder now has the ability to update firmware over UART, but now enters the bootloader by holding both feeder buttons until the blue and red flashing lights stop. Check out the [feeder programming page](../../feeders/3-software-update/index.md) to see full instructions.
 
 ## Fix #2: Interposer Board Installation
 
